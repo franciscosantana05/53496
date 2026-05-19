@@ -1,0 +1,3 @@
+int errorLexico(int a) {
+    return a # 2;
+}

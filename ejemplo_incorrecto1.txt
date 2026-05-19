@@ -1,0 +1,3 @@
+int errorSintactico(int x) {
+    return x + 5
+}
